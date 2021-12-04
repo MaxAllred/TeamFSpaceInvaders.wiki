@@ -1,4 +1,14 @@
 Welcome to the TeamFSpaceInvaders wiki!
 
-Developed by Kathleen Anderson, Janera Smith, and Max Allred
+# Summary
+Max Allred implemented the scoreboard functionality, sound functionality, adjusted screen size, multiple levels and movement patterns, bonus power-up
 
+
+# Images
+![Ship](https://imgur.com/OFh4PFn)
+![Menu](https://imgur.com/AIIgvv5)
+![Scoreboard](https://imgur.com/Q3dljFD)
+
+
+# Wow factor
+being able to pause and unpause the game using P and U respectively.
