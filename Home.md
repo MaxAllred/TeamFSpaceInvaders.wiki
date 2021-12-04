@@ -3,6 +3,8 @@ Welcome to the TeamFSpaceInvaders wiki!
 # Summary
 Max Allred implemented the scoreboard functionality, sound functionality, adjusted screen size, multiple levels and movement patterns, bonus power-up
 
+Janera Smith was able to create and display the bonus enemy ship, chose a sound for the bonus enemy ship appearing on the screen, chose a sound for when the player wins the game, and helped out with any refactoring and debugging to eliminate code smell and duplication. Janera also provided a WOW factor for the functionality, which is pausing and un-pausing the game.
+
 
 # Images
 ![Ship](https://i.imgur.com/OFh4PFn.png)
