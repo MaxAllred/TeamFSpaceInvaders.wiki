@@ -6,8 +6,8 @@ Max Allred implemented the scoreboard functionality, sound functionality, adjust
 
 # Images
 ![Ship](https://i.imgur.com/OFh4PFn.png)
-![Menu](https://imgur.com/AIIgvv5)
-![Scoreboard](https://imgur.com/Q3dljFD)
+![Menu](https://i.imgur.com/AIIgvv5.png)
+![Scoreboard](https://imgur.com/Q3dljFD.png)
 
 
 # Wow factor
