@@ -5,7 +5,7 @@ Max Allred implemented the scoreboard functionality, sound functionality, adjust
 
 
 # Images
-![Ship](https://imgur.com/OFh4PFn)
+![Ship](https://i.imgur.com/OFh4PFn.png)
 ![Menu](https://imgur.com/AIIgvv5)
 ![Scoreboard](https://imgur.com/Q3dljFD)
 
